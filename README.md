@@ -76,6 +76,16 @@ relative decline   : full 35% | stable 31% | level-robust 27%
 receiver-ranking Spearman across levels: 0.76, 0.85, 0.76
 ```
 
+## Note on Figure S6
+
+`fig_climate_adjustment` supports two conventions and they support different
+claims. The default reproduces the published figure; `--scale-matched` holds
+the measurement scale and penalty fixed across stages so that the climate
+adjustment is the only thing varying. The stable stages agree under both, but
+the sharp initial drop appears only under the default. The reasoning is set out
+in full in [FIGURES.md](FIGURES.md#reproducibility-note-on-figure-s6); anyone
+citing this figure should read that section first.
+
 ## License
 
 Code is MIT (see [LICENSE](LICENSE)). Derived outputs in `derived/` are

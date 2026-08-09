@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Directional dengue spread across Costa Rican cantons: analysis and figure code"
+message: "If you use this software, please cite both the software and the paper."
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Sanchez
+    given-names: Fabio
+    affiliation: "CIMPA and Escuela de Matematica, Universidad de Costa Rica"
+    email: fabio.sanchez@ucr.ac.cr
+abstract: >-
+  Reconstructs climate-adjusted directional dengue associations between the 81
+  cantons of Costa Rica from weekly Ministry of Health surveillance, 1993-2012,
+  and regenerates every figure in the accompanying manuscript.
+keywords:
+  - dengue
+  - Costa Rica
+  - spatial epidemiology
+  - surveillance
+  - metapopulation
+  - non-normal operators
+references:
+  - type: article
+    title: "Network amplification of dengue declines as endemicity rises: climate-adjusted directional spread across Costa Rican cantons, 1993-2012"
+    authors:
+      - family-names: Sanchez
+        given-names: Fabio
+    year: 2026
